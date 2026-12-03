@@ -101,7 +101,9 @@
       }
       const hMatch = line.match(/^(#{1,4})\s+(.+)$/);
       if (hMatch) {
-        html += `<h${hMatch[1].length}>${renderInline(hMatch[2])}</h${hMatch[1].length}>`;
+        const secM = hMatch[2].match(/^(\d+)\.(\d+)/);
+        const idAttr = secM ? ` id="sec-${secM[1]}-${secM[2]}"` : "";
+        html += `<h${hMatch[1].length}${idAttr}>${renderInline(hMatch[2])}</h${hMatch[1].length}>`;
         i++;
         continue;
       }
@@ -246,7 +248,9 @@
     else if (view.type === "quiz") renderQuiz(main, view.id || 0);
     else if (view.type === "syllabus") renderSyllabus(main);
     else if (view.type === "audit") renderAudit(main);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    else if (view.type === "media" && window.SUST_ENHANCEMENTS) window.SUST_ENHANCEMENTS.renderMediaView(main);
+    window.scrollTo({ top: 0, behavior: "instant" });
+    if (window.SUST_ENHANCEMENTS) window.SUST_ENHANCEMENTS.onViewRendered(view, main);
   }
 
   // ==================== HOME ====================
@@ -827,6 +831,7 @@
         applyTheme(); updateProgressUI(); navigate({ type: "home" });
       }
     };
+    window.SUST_BRIDGE = { navigate };
     initSearch();
     updateProgressUI();
     navigate({ type: "home" });

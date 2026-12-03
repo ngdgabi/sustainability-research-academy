@@ -35,6 +35,7 @@
       </div>
 
       <div class="topbar-right">
+        <button id="mobileSearchBtn" class="icon-btn mobile-only" aria-label="Keresés megnyitása" title="Keresés">⌕</button>
         <nav class="ngd-lang-sw" aria-label="Language"><a href="index.html" class="active" aria-current="page">HU</a><a href="index.en.html">EN</a><a href="index.zh.html">中文</a></nav>
         <button id="themeToggle" class="icon-btn" title="Világos / Sötét mód">☀</button>
         <div class="progress-pill" id="progressPill" title="Tanulási előrehaladás">
@@ -51,6 +52,10 @@
           <button class="nav-item active" data-view="home">
             <span class="nav-icon">◈</span>
             <span class="nav-label">Kezdőlap &amp; 5 Részes Útvonal</span>
+          </button>
+          <button class="nav-item" data-view="media">
+            <span class="nav-icon">▶</span>
+            <span class="nav-label">Videóleckék, Ábrák &amp; Szótár</span>
           </button>
           <button class="nav-item" data-view="labs">
             <span class="nav-icon">⚙</span>
@@ -90,6 +95,8 @@
 
   <script src="data/docs_bundle.js"></script>
   <script src="data/course_meta.js"></script>
+  <script src="data/enhancements_data.js"></script>
+  <script src="enhancements.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

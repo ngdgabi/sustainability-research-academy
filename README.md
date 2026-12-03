@@ -20,6 +20,13 @@ Gyakorlatorientált, interaktív, **háromnyelvű (HU / EN / 中文)** oktatási
 - **Önellenőrző Kvízek és Esettanulmányok:** 20 interaktív kérdés (részenként 4) azonnali magyarázattal és 80%-os továbblépési küszöbbel + 5 módszertani esettanulmány.
 - **Interaktív Capstone Munkafüzet:** Automatikusan mentődő, Markdownba exportálható munkalap 3 előre elkészített indító sablonnal (A: Városi mobilitás, B: Háztartási átmenet, C: Helyi környezeti konfliktus).
 - **10 Hetes Tematika és 10 Pontos Fenntarthatósági Kutatási Audit.**
+- **v2.0 Vizuális, Videós, Példatári & Mobil Frissítés (HU / EN / 中文):**
+  - **6 Animált 1 Perces Magyarázó Videó (Micro-Videos):** Inter- vs. transzdiszciplinaritás, Exeter-paradoxon, Arnstein-létra, GDP vs. HPI/MEFA/HANPP, GIS zajtérképezés és életesemény-átmenetek — szinkronizált felirattal és választható hangalámondással (`hu-HU` / `en-US` / `zh-CN`).
+  - **8 Vizuális Fogalmi Ábra (Inline SVG):** Diszciplináris együttműködés 4 szintje, Exeter háztartási survey folyamat, Arnstein Részvételi Létra, globális indikátorok (GDP/HDI/HPI/ES), MEFA/HANPP/EF társadalmi metabolizmus, GIS zajtérképezés, életesemény-lehetőségablak és tudomány–szakpolitika híd.
+  - **20 Mindennapi Gyakorlati Példa:** Mind a 10 fejezetben 2–2 valós példa és módszertani tanulság 3 nyelven.
+  - **Pontos Lecke-ugrás Kvízekből & Esettanulmányokból:** Mind a 20 kvízkérdés és 5 esettanulmány közvetlenül a pontos fejezet/alfejezet részhez ugrik kiemeléssel + „Vissza a kvízhez” gombbal.
+  - **24 Alapfogalmas Háromnyelvű Szótár (HU · EN · 中文) & Kínai Terminológia-finomítás.**
+  - **Okostelefon-optimalizált Felület:** Mobil keresősáv, háttér-érintéssel záródó menü, görgethető táblázatok, 40+ px érintési felületek és lebegő „↑ Elejére” gomb.
 
 ## Önálló Markdown forrásdokumentum
 

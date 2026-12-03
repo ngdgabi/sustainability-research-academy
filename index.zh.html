@@ -35,6 +35,7 @@
       </div>
 
       <div class="topbar-right">
+        <button id="mobileSearchBtn" class="icon-btn mobile-only" aria-label="打开搜索" title="搜索">⌕</button>
         <nav class="ngd-lang-sw" aria-label="Language"><a href="index.html">HU</a><a href="index.en.html">EN</a><a href="index.zh.html" class="active" aria-current="page">中文</a></nav>
         <button id="themeToggle" class="icon-btn" title="明亮 / 暗黑模式">☀</button>
         <div class="progress-pill" id="progressPill" title="学习进度">
@@ -51,6 +52,10 @@
           <button class="nav-item active" data-view="home">
             <span class="nav-icon">◈</span>
             <span class="nav-label">首页 &amp; 5步学习路径</span>
+          </button>
+          <button class="nav-item" data-view="media">
+            <span class="nav-icon">▶</span>
+            <span class="nav-label">动画微课、图解与术语表</span>
           </button>
           <button class="nav-item" data-view="labs">
             <span class="nav-icon">⚙</span>
@@ -90,6 +95,8 @@
 
   <script src="data/docs_bundle.zh.js"></script>
   <script src="data/course_meta.zh.js"></script>
+  <script src="data/enhancements_data.js"></script>
+  <script src="enhancements.js"></script>
   <script src="app.zh.js"></script>
 </body>
 </html>
