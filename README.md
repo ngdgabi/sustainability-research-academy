@@ -1,6 +1,13 @@
 # Fenntarthatósági Kutatás Akadémia (Sustainability Research Academy)
 
-Gyakorlatorientált, interaktív magyar nyelvű oktatási anyag és webes tanulási alkalmazás **Frances Fahy & Henrike Rau (szerk.): *Methods of Sustainability Research in the Social Sciences*** (SAGE Publications, 2013) kötete alapján.
+Gyakorlatorientált, interaktív, **háromnyelvű (HU / EN / 中文)** oktatási anyag és webes tanulási alkalmazás **Frances Fahy & Henrike Rau (szerk.): *Methods of Sustainability Research in the Social Sciences*** (SAGE Publications, 2013) kötete alapján.
+
+## Élő online elérés (GitHub Pages)
+
+- **Magyar (HU):** https://ngdgabi.github.io/sustainability-research-academy/
+- **English (EN):** https://ngdgabi.github.io/sustainability-research-academy/index.en.html
+- **简体中文 (ZH):** https://ngdgabi.github.io/sustainability-research-academy/index.zh.html
+- **NGD Study Academy (összes kurzus):** https://ngdgabi.github.io/ngd-study-academy/
 
 ## Mit tartalmaz a csomag?
 
